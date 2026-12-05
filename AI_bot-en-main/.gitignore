@@ -1,0 +1,7 @@
+.env
+diary.db
+__pycache__/
+fotos/
+backup/
+avebot/
+avebot.zip
