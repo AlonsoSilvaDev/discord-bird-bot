@@ -81,9 +81,3 @@ Necesitas Python 3.11. Los comandos son para Windows (PowerShell).
 - Puede confundirse con imágenes sin aves y darles puntos. Se podría mejorar entrenando una clase "no es un ave".
 - Una foto recortada o guardada de nuevo cuenta como distinta.
 - La información sobre alimentos es orientativa y no reemplaza a un veterinario.
-
-## Mejoras futuras
-
-- Reconocer más especies de aves.
-- Retos diarios y rachas.
-- Recordatorios.
